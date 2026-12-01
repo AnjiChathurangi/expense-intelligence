@@ -1,18 +1,38 @@
+
 # Virtual environment
 .venv/
+venv/
+env/
 
 # Python cache
 __pycache__/
 *.py[cod]
+*$py.class
 
-# Environment variables
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
 
-# Testing
+# Testing and coverage
 .pytest_cache/
+.coverage
+htmlcov/
 
-# IDE
+# IDE and editor
 .vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+*.tmp
