@@ -181,6 +181,32 @@ The Streamlit application contains five main sections.
 - Automatic anomaly predictions
 - Saved transaction confirmation
 
+
+
+
+Dashboard Screenshots
+
+1. Dashboard Overview
+![Dashboard Overview](screenshots/dashboard_overview.png)
+
+
+2. Spending Analysis
+![Spending Analysis](screenshots/spending_analysis.png)
+
+
+3. Anomaly Monitoring
+![Anomaly Monitoring](screenshots/anomaly_monitoring.png)
+
+
+4. Transaction Explorer
+![Transaction Explorer](screenshots/transaction_explorer.png)
+
+
+5. Add Transaction
+![Add Transaction](screenshots/add_transaction.png)
+
+
+
 ## Project Structure
 
 ```text
